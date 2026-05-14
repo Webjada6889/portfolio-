@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aliyu Umar Jada | Frontend Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Aliyu Umar Jada</div>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="nav-right">
+                <button id="themeToggle" class="theme-btn"><i class="fas fa-moon"></i></button>
+                <button class="mobile-menu" id="mobileMenu">☰</button>
+            </div>
+        </nav>
+
+        <div class="hero" data-aos="fade-down">
+            <h1>Hi, I'm <span class="highlight">Aliyu Umar Jada</span></h1>
+            <p class="title">Frontend Web Developer</p>
+            <p class="description">Crafting modern, responsive, and delightful web experiences.</p>
+            
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">View Projects</a>
+                <a href="Aliyu_Umar_Jada_Resume.pdf" target="_blank" class="btn btn-secondary" id="resumeBtn">
+                    <i class="fas fa-download"></i> Download Resume
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Rest of your sections remain the same -->
+    <section id="about" data-aos="fade-up">
+        <h2>About Me</h2>
+        <p>
+            Hello! My name is Aliyu Umar Jada. I am a passionate Frontend Web Developer based in Lagos, 
+            Nigeria. I specialize in building modern, responsive, and user-centric websites.
+        </p>
+    </section>
+
+    <section id="skills" data-aos="fade-up">
+        <h2>My Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card" data-aos="zoom-in"><i class="fab fa-html5"></i><span>HTML5</span></div>
+            <div class="skill-card" data-aos="zoom-in"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+            <div class="skill-card" data-aos="zoom-in"><i class="fab fa-js"></i><span>JavaScript</span></div>
+            <!-- <div class="skill-card" data-aos="zoom-in"><i class="fab fa-git-alt"></i><span>Git & GitHub</span></div>
+            <div class="skill-card" data-aos="zoom-in"><i class="fas fa-mobile-alt"></i><span>Responsive Design</span></div> -->
+        </div>
+    </section>
+
+    <section id="projects" data-aos="fade-up">
+        <h2>Featured Projects</h2>
+        <div class="projects-grid">
+            <div class="project" data-aos="fade-up">
+                <h3>JADA Exam App</h3>
+                <p>Full-featured online examination system with timer, auto-grading, and dark mode.</p>
+                <div class="tech">HTML • CSS • JavaScript</div>
+            </div>
+
+            <div class="project" data-aos="fade-up">
+                <h3>Player Registration System</h3>
+                <p>Dynamic registration portal with localStorage, search & filter.</p>
+                <div class="tech">HTML • CSS • JavaScript</div>
+            </div>
+
+            <div class="project" data-aos="fade-up">
+                <h3>Portfolio Website</h3>
+                <p>Modern responsive portfolio with dark mode and smooth animations.</p>
+                <div class="tech">HTML • CSS • JavaScript</div>
+            </div>
+
+            <div class="project" data-aos="fade-up">
+                <h3>Task Management App</h3>
+                <p>Drag & drop todo app with categories and persistence.</p>
+                <div class="tech">HTML • CSS • JavaScript</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" data-aos="fade-up">
+        <h2>Testimonials</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial" data-aos="fade-up">
+                <p>"Aliyu delivered an excellent exam portal for feature generation. Very professional!"</p>
+                <strong>— Abdullaziz Umar Jada, Founder Kasuwa 360</strong>
+            </div>
+            <div class="testimonial" data-aos="fade-up">
+                <p>"His attention to detail and clean code is impressive!"</p>
+                <strong>— Fatima A., Startup Founder</strong>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" data-aos="fade-up">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" rows="6" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+
+        <a href="https://wa.me/07026571314" class="whatsapp" target="_blank">
+            <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Aliyu Umar Jada. All Rights Reserved. | Gombe, Nigeria</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

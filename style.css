@@ -1,0 +1,167 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+    --bg: #f8fafc;
+    --text: #333;
+    --card: white;
+    --primary: #0ea5e9;
+}
+
+[data-theme="dark"] {
+    --bg: #0f172a;
+    --text: #e2e8f0;
+    --card: #1e2937;
+    --primary: #38bdf8;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    transition: all 0.4s;
+}
+
+.navbar {
+    position: fixed;
+    top: 0; width: 100%;
+    background: rgba(15, 23, 42, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 1rem 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    color: white;
+}
+
+.logo { font-size: 1.7rem; font-weight: bold; }
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 2rem;
+    font-weight: 500;
+}
+
+.nav-right { display: flex; align-items: center; gap: 15px; }
+
+.theme-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+
+/* Hero */
+.hero {
+    background:url('Picture.png');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 180px 20px 120px;
+}
+
+.highlight { color: var(--primary); }
+
+.btn {
+    padding: 14px 32px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.btn-primary { background: var(--primary); color: white; }
+.btn-secondary { background: transparent; border: 2px solid white; color: white; }
+
+.btn:hover { transform: translateY(-5px); }
+
+/* Sections */
+section { padding: 90px 8%; max-width: 1200px; margin: 0 auto; }
+
+h2 { text-align: center; font-size: 2.6rem; margin-bottom: 50px; color: var(--text); }
+
+/* Skills & Projects */
+.skills-grid, .projects-grid, .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.skill-card, .project, .testimonial {
+    background: var(--card);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: 0.4s;
+}
+
+.skill-card:hover, .project:hover, .testimonial:hover {
+    transform: translateY(-10px);
+}
+
+.tech { color: var(--primary); margin-top: 15px; font-weight: 500; }
+
+/* Contact */
+form {
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+button{
+    background:linear-gradient(135deg,#2563eb,#1e40af);
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:1rem;
+    font-weight:bold;
+    transition:0.3s;
+    box-shadow:0 5px 15px rgba(37,99,235,0.3);
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(37,99,235,0.4);
+}
+
+button:active{
+    transform:scale(0.98);
+}
+
+input, textarea {
+    padding: 16px;
+    border: 2px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 1rem;
+    background: var(--card);
+    color: var(--text);
+}
+
+.whatsapp {
+    display: block;
+    margin: 40px auto;
+    padding: 16px 40px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    width: fit-content;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 40px;
+    background: #0f172a;
+    color: white;
+}
